@@ -15,7 +15,7 @@ Repositório público, contendo:
 ## ▶️ INTRODUÇÃO
 
 ### Objetivo
-O objetivo deste projeto foi desenvolver e implantar um chatbot baseado em Inteligência Artificial Generativa, que contribua com roteiro de viagem para inreressados, entregando recomendações por exemplo de atrações, pontos turísticos e onde comer, considerando todo o contexto da viagem (data, viajantes, hobbies e etc.)
+O objetivo deste projeto foi desenvolver e implantar um chatbot baseado em Inteligência Artificial Generativa, que contribua com roteiro de viagem para interessados, entregando recomendações por exemplo de atrações, pontos turísticos e onde comer, considerando todo o contexto da viagem (data, viajantes, hobbies e etc.)
 
 ### Solução Desenvolvida
 Código desenvolvido em Python, utilizando modelo open source disponibilizado pela NVIDIA. A aplicação foi desenvolvida em Python utilizando Streamlit e publicada em uma máquina virtual na Oracle Cloud.
